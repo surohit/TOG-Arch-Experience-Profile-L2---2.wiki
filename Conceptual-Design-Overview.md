@@ -1,3 +1,4 @@
 Conceptual Design Overview
 
-![image](https://user-images.githubusercontent.com/6203721/224657486-ebb4f0d2-37cb-4fb4-828b-c2b13994aab4.png)
+![image](https://user-images.githubusercontent.com/6203721/228718985-7d5d44e1-21ed-4361-9069-726953044886.png)
+
