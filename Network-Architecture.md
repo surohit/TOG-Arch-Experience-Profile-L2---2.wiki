@@ -6,6 +6,7 @@
 
 
 2. Network Segmentation Schematic Architecture
+
                    a. TSQ Network Segmentation
 
 ![image](https://github.com/surohit/TOG-Arch-Experience-Profile-L2---2/assets/6203721/7ac9afe6-0251-4f5f-a318-b21dc9f05027)
