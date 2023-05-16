@@ -1,4 +1,5 @@
 Conceptual Design Overview
 
-![image](https://user-images.githubusercontent.com/6203721/228718985-7d5d44e1-21ed-4361-9069-726953044886.png)
+![image](https://github.com/surohit/TOG-Arch-Experience-Profile-L2---2/assets/6203721/668def21-d676-409b-8e7f-1d6a3e9ac05e)
+
 
